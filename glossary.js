@@ -11,6 +11,8 @@
   const reset = document.getElementById('glossary-reset');
   const normalize = text => text.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g, '').replace(/[’'“”"]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
   const byId = new Map(data.map(entry => [entry.id, entry]));
+  // A hyphen can distinguish a redirect from its destination (Ghost-Ship and Ghost Ship).
+  const exactTerms = new Map(data.map(entry => [entry.term.toLowerCase(), entry]));
   const byTerm = new Map(data.map(entry => [normalize(entry.term), entry]));
   const shortNames = new Map();
   for (const entry of data) {
@@ -18,7 +20,7 @@
     if (!shortNames.has(name)) shortNames.set(name, entry);
     else shortNames.set(name, null);
   }
-  const resolveTerm = name => byTerm.get(normalize(name)) || shortNames.get(normalize(name));
+  const resolveTerm = name => exactTerms.get(name.toLowerCase()) || byTerm.get(normalize(name)) || shortNames.get(normalize(name));
   const searchable = data.map(entry => ({entry, name: normalize(entry.term), text: normalize(entry.term + ' ' + entry.definition)}));
   const chapterStarts = [1, 10, 23, 34, 43, 54, 67, 78, 92, 105, 115, 130, 141, 151, 166];
   const batchSize = 60;
@@ -37,19 +39,32 @@
     if (className) a.className = className;
     return a;
   }
+  function appendText(p, text, entry) {
+    // Names often contain commas. Only a semicolon separates multiple targets.
+    const refs = /(\b[Ss]ee (?:also )?)([^.]+(?:\.{3}[^.]*)*)\.(?=\s|$)/g;
+    let start = 0;
+    for (const match of text.matchAll(refs)) {
+      const names = match[2].split('; ');
+      const targets = names.map(resolveTerm);
+      if (targets.some(t => !t || t.id === entry.id)) continue;
+      p.append(text.slice(start, match.index), match[1]);
+      targets.forEach((t, index) => {
+        if (index) p.append('; ');
+        p.append(link(names[index], t.id));
+      });
+      p.append('.');
+      start = match.index + match[0].length;
+    }
+    p.append(text.slice(start));
+  }
   function definition(entry) {
     const p = document.createElement('p');
-    const crossReference = entry.definition.match(/^See\s+(.+?)\.?$/i);
-    const destination = crossReference && resolveTerm(crossReference[1]);
-    if (destination && destination.id !== entry.id) {
-      p.append('See ', link(crossReference[1].replace(/\.$/, ''), destination.id), '.');
-      return p;
-    }
     // Parenthetical page references retain their wording and open the corresponding guide chapter.
     const references = /\((\d{1,3}(?:\s*[-–]\s*\d{1,3})?(?:\s*,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)*)\)/g;
     let offset = 0;
     for (const match of entry.definition.matchAll(references)) {
-      p.append(entry.definition.slice(offset, match.index), '(');
+      appendText(p, entry.definition.slice(offset, match.index), entry);
+      p.append('(');
       for (const part of match[1].split(/(,\s*)/)) {
         const page = Number(part.match(/^\d+/)?.[0]);
         const endText = part.match(/[-–]\s*(\d+)$/)?.[1];
@@ -70,7 +85,7 @@
       p.append(')');
       offset = match.index + match[0].length;
     }
-    p.append(entry.definition.slice(offset));
+    appendText(p, entry.definition.slice(offset), entry);
     return p;
   }
   function card(entry) {
@@ -85,6 +100,9 @@
     const permalink = link('Link to this entry', entry.id);
     permalink.setAttribute('aria-label', 'Link to ' + entry.term);
     tools.append(permalink);
+    if (entry.id === 'glossary-entry-swinburne') {
+      tools.append(' · ', link('Compare the two readings', 'swinburne'));
+    }
     section.append(h3, definition(entry), tools);
     return section;
   }

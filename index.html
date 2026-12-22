@@ -122,6 +122,7 @@
             transition: all 0.3s ease;
             flex-shrink: 0;
         }
+        .audio-btn[hidden] { display: none; }
         .audio-btn:hover {
             border-color: var(--biolum);
             box-shadow: 0 0 12px rgba(0,229,176,0.3);
@@ -405,7 +406,7 @@
     .sidebar-header { padding-top: 18px; }
     .particles { left: 0; }
     .content-section { scroll-margin-top: 65px; }
-    #sebastian-resurrection-hope, #glossary :is(#glossary-entry-inneall, #glossary-entry-lazar-sebastian, #glossary-entry-sea-louse-epilog-by, #glossary-entry-spring-mechanisms-coffins, #glossary-entry-log-books-of-the-world, #glossary-entry-egg-serpents):target { scroll-margin-top: 65px; }
+    #swinburne, #sebastian-resurrection-hope, #glossary :is(#glossary-entry-inneall, #glossary-entry-lazar-sebastian, #glossary-entry-sea-louse-epilog-by, #glossary-entry-spring-mechanisms-coffins, #glossary-entry-log-books-of-the-world, #glossary-entry-egg-serpents):target { scroll-margin-top: 65px; }
 }
 @media (max-width: 500px) {
     .chapter-header h2 { font-size: 1.5rem; }
@@ -503,7 +504,7 @@
 <span class="depth-label">Depth</span>
 <div class="depth-bar"><div class="depth-fill" id="depthFill"></div></div>
 </div>
-<audio id="ambientAudio" loop="">
+<audio id="ambientAudio" preload="metadata" loop="">
 <source src="Serpent_s-Egg-Destination-Town.mp3" type="audio/mpeg"/>
 </audio>
 <div class="nav-section">
@@ -571,7 +572,9 @@
 <p><strong>Lord Randal:</strong> A human boy, vitro-conceived, with I.Q. “clear off the scale.” Blue-eyed and ruddy-featured, he will later become Captain of the Nine.</p>
 <p><strong>Inneall:</strong> An Ambulatory Mime-Human Computer who insists she is a girl despite being grammatically male and rationally sexless. She takes the pirate name Bloody Mary Muldoon and creates an ocean.</p>
 <p><strong>Axel:</strong> An Axel’s Ape, a member of the species also called Smithy Apes, Golden Apes, or Blue-Eyed Apes. Brought from Second Eden as an infant, he carries the potential to wake all of Second Humanity.</p>
-<p>Their proposed Swinburne motto: “Where three men stand together / Are kingdoms less by three.” Each has signature colors and geometries: Axel is the golden pentagon with five arms, Lord Randal the orange square, Inneall the lavender-purple triangle.</p>
+<p>Axel proposes two lines from Swinburne as a motto for the Three. His version reads “Where three men stand together / Are kingdoms less by three.” Inneall objects that they are a girl and two boys. Axel wonders what the kings will do when they feel threatened (2).</p>
+<p id="swinburne">Compare Swinburne, <a href="https://swinburne.luddy.indiana.edu/acs0000001-01-i033.html" style="color: #245c60;">“A Song in Time of Order. 1852,”</a> lines 15–20. Where Swinburne has “While three men hold together,” Axel has “Where three men stand together.” In the next stanza the men put to sea and leave the land to the kings. Inneall proposes to leave them no land at all (147).</p>
+<p>Each has signature colors and geometries: Axel is the golden pentagon with five arms, Lord Randal the orange square, Inneall the lavender-purple triangle.</p>
 </div></div>
 <div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>The Third Track: Learning to Read</h3><span class="toggle">▼</span></div><div class="section-body">
 <p>The year 2035 is a post-literate age. Books are called “third tracks” of “two-track prowls.” The first track is sound: high winds, thunder, screaming alligators, rutting giraffes. The second track is visual: sketchy cartoons, geometric forms, with only one frame in a hundred fully drawn. The third track, printed text, appears only on some prowls.</p>
@@ -602,7 +605,7 @@
 <li>Second Eden located in Gamu Gofa, Ethiopia</li>
 <li>Unfallen People revealed as Gargoyles</li>
 <li>Prester John as King-Emperor of Second People</li>
-<li>Alpha follows raiders to America</li>
+<li>Alpha frees thirty-two Apes from American zoos</li>
 </ul></div>
 </div>
 <div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>Axel Grindstone’s Mission to Find the Other Eden</h3><span class="toggle">▼</span></div><div class="section-body">
@@ -628,7 +631,8 @@
 <div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>Alpha Founds Ape’s Alley</h3><span class="toggle">▼</span></div><div class="section-body">
 <p>When five hundred Axel’s Apes were led away in iron fetters (which they had themselves refurbished at their forges, saying, “We would be ashamed to go in such shoddy fetters”), a powerful unfettered male followed. This was <strong>Alpha</strong>, the father of the newborn Axel.</p>
 <p>“I will not go back,” Alpha declared. “I will go wherever I wish in this world and nobody will stop me. I am the father of the new-born boy and I will watch over him from a near distance.” When told he could never find his son in America, Alpha replied: “I can find anything or anybody on this world.”</p>
-<p>Alpha discovered the limestone caves under the city where the Lynn-Randal Experiment would take place. He knew about old capped gas wells running through those caves. There he founded <strong>Ape’s Alley</strong>, joined by freed Apes from zoos and by despised “white trash” humans who chose to throw in with them. This became the underground kingdom described in Chapter One.</p>
+<p>Alpha follows the raiders only as far as Arba Mench. He starts walking west on a road in Ethiopia and continues walking west on a road in the United States. He visits six American zoos by night, bends the bars, and whistles to his friends. Eight males and twenty-four females join him (21).</p>
+<p>In the limestone caves beneath the city where the Lynn-Randal Experiment is under way, Alpha and his friends establish <strong>Ape’s Alley</strong>. Some of the city’s despised “white trash” join them (22).</p>
 </div></div>
 </article>
 <!-- Chapter 3 -->
@@ -693,7 +697,7 @@
 </ul></div>
 <div class="column"><h4>Major Plot Developments</h4><ul>
 <li>Computer legends of human origins</li>
-<li>Humans as “ripped” seventh creation</li>
+<li>Mankind as the “seventh creature with the very small rip in it”</li>
 <li>Dolophonos species questioned</li>
 </ul></div>
 </div>
@@ -732,8 +736,8 @@
 <p>The Ape Cavern is a chain of natural limestone caves. Branches of the Arkansas River flow underground through some windings. Water has always trickled down through the roof, forming limestone pillars and “statues (with Gargoyle faces).” The caverns connect to city sewers, old Hickory Coal Mines, and half a dozen capped natural-gas wells.</p>
 <p>The Apes have illegally tapped these wells, using gas for illumination and power. Quartz-glass fixtures of their own making light the underground. This mimics the original cenaculum in Second Eden, where methane rose through a rock fissure and lightning struck every night to ignite it.</p>
 <p>Apes’ Lane is the urban downtown of Apes’ Caverns: shops, studios, clubs, meeting halls, a movie theatre showing silent films “made exclusively for this one theatre, the only new silents still made in the world.” There are taverns serving mushroom wine, a weakness that “almost took them out of the Unfallen category, but not quite.”</p><p>The smithies with gas-fired forges can fabricate almost anything. The mint produces gold Somali Shillings worth three hundred dollars each. The Apes mine gold nearby; they “could smell and appraise deposits of all metals to distances of two hundred kilometers, through the earth or through the air.”</p></div></div>
-<div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>Satrap Saint Ledger and the Yacht</h3><span class="toggle">▼</span></div><div class="section-body"><p>Inneall’s Ocean now covers “several square miles,” and at least four yacht-owning gentlemen have put vessels on it. <strong>Satrap Saint Ledger</strong>, a wealthy diver and hydraulic engineer, has a suite in the New Eden Hotel in Ape Alley. His computer and ape friends build locks connecting it to his yacht, the <em>Annabella Saint Ledger</em>. He calls the passage the “Allez-Oop”; the Apes call it the “Alley Oop” or “Up-You-Go.”</p>
-<p>Inneall demands the yacht and insists that Satrap continue to pay her pirate crew and expenses. They negotiate an agreement signed in blood. Satrap adds a condition: he will adopt Inneall in place of his dead daughter Annabella. Inneall accepts, takes Annabella’s name, and boards the ship with her own crew. Alpha subsequently agrees to adopt her as his granddaughter.</p></div></div>
+<div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>Satrap Saint Ledger and the Yacht</h3><span class="toggle">▼</span></div><div class="section-body"><p>Inneall’s Ocean now covers “several square miles,” and at least four yacht-owning gentlemen have put vessels on it. <strong>Satrap Saint Ledger</strong>, a midas whose hobbies include ocean diving and hydraulic engineering, has a suite in the New Eden Hotel in Ape Alley. His computer and ape friends build locks connecting it to his yacht, the <em>Annabella Saint Ledger</em>. He calls the passage the “Allez-Oop”; the Apes call it the “Alley Oop” or “Up-You-Go.”</p>
+<p>Inneall demands the yacht and insists that Satrap continue to pay her pirate crew and expenses. They negotiate an agreement signed in blood. Satrap adds a condition: he will adopt Inneall in place of his dead daughter Annabella. Inneall accepts, takes Annabella’s name, and boards the ship with her own crew. Since Satrap has already adopted her as his daughter, Inneall asks Alpha to adopt her as his granddaughter (49, 52).</p></div></div>
 <div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>The Dolophonoi Threat</h3><span class="toggle">▼</span></div><div class="section-body">
 <p>Strange arrivals come to the neighborhood at summer’s end, just before The Three turn ten. Giant yellow Apes appear and disappear into the ground. Reports of babies having heads bitten off are never verified; in fact, the “common people” like the Funny-Faced Apes.</p>
 <p>A fortune-teller on North Rockford prophesies that “the Battle of Armageddon was going to begin in the limestone caverns and old coal-mines under the city, that it might begin yet this year, and that it would be worldwide before it ran its course.” The narration allows that the fortune-teller may be partly right.</p>
@@ -768,7 +772,7 @@
 <p>Inneall’s Ocean now captures “the valleys of the Verdigris, Grand, Illinois, Arkansas, and Middle and Lower Mississippi Rivers,” and seems likely to fill the whole area occupied by the Mid-American Ocean “thrice in geological times.” The garish sun over Heart’s Desire Cove results from Inneall diverting solar power to make her ocean grow.</p>
 </div></div>
 <div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>The Twelve Contemporaries</h3><span class="toggle">▼</span></div><div class="section-body">
-<p><strong>Wintergreen-Luna Experiment:</strong> Marino the young male seal (“fastest intelligence and fastest wit”), Luas the young male angel (a “genuine angel” obtained with great difficulty, who stays “more of an observer than a participant”), and Henryetta the young female human (“the most contrary human that most people have ever seen”).</p>
+<p><strong>Wintergreen-Luna Experiment:</strong> Marino the young male seal (“the fastest intelligence and the fastest wit”), Luas the young male angel (a “genuine angel” obtained with great difficulty, who stays “more of an observer than a participant”), and Henryetta the young female human (“the most contrary human that most people have ever seen”).</p>
 <p><strong>Dorantes-Saleh Experiment:</strong> Lutin the young female python (can foresee the future “as can all pythons” but cannot always explain it well), Dubu the young female bear (called “Little Mother,” seeming “more human than any of the twelve”), and Schimp the young male chimpanzee (doctorate and masters by age eight, “quite erudite”).</p>
 <p><strong>Gruenbaum-McGregor Experiment:</strong> Gajah the unborn female Indian Elephant (a probable “Wonder of the World Elephant” with ten-year gestation), Carcajou the young male wolverene (“half animal and half devil,” intelligence “clear-off-the-secret-scale”), and Popugai the young male Kea parrot (knows the basic vocabularies of six hundred human languages and “many thousands of insect, reptile, animal, and bird languages”).</p>
 <p>Lutin foretells Gajah’s fate, then weeps: “She will not be born. She will never be born.” Earlier, she tells Henryetta: “You will shed your blood avidly and passionately. Shedding your blood will be your great act of love.”</p>
@@ -863,6 +867,7 @@
 </div></div>
 <div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>Preparing the Invisible Ship</h3><span class="toggle">▼</span></div><div class="section-body">
 <p>The <em>Annabella Saint Ledger</em> is provisioned for battle: an enchanted brass cannon from the <em>Golden Hind</em> with self-perpetuating cannonballs, a steam calliope, seven drums of Invisible Paint, thirty tons of calking compound (to waterproof the house on sinking Tom Dooley’s Island), and blood plasma. “Pirates bleed a lot when they’re in bloody combat.”</p>
+<p>Henryetta tells Satrap that she burned down seven successive Waif-arama buildings. She discovered at nine days old that she could set fires at a distance. At Satrap’s invitation she burns a statuette of the Unknown Animal made of supposedly fireproof wotto metal (96–97).</p>
 <p><strong>Carcajou is now in his human form.</strong> A powerful Dolophonos briefly confronts him in the clubroom, touches his shoulder with a burst of sparks, and leaves him groaning in pain. Carcajou fears that the wolverene-devil cast out by Luas will return.</p>
 <p>Eleven wolverenes come howling for Carcajou. Luas goes out to deal with them: “I turned them into devil-fish,” he reports, “and they had to rush into the ocean before they drowned in the air.” Then Luas departs: “I was never really of your number. I was an observer only.”</p>
 <p>The Nine paint the ship invisible all through the Second Night of Summerset, finishing at false dawn.</p>
@@ -924,16 +929,16 @@
 </ul></div>
 </div>
 <div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>Persimmon Manor</h3><span class="toggle">▼</span></div><div class="section-body">
-<p>Tom Dooley’s Island is sinking. The <em>Annabella Saint Ledger</em> docks at a new dock “already too low in the water.” The Nine arrive at <strong>Persimmon Manor</strong>, “the ultimate in large ranch houses.” Satrap says the persimmon-wood house was built by the great-great-grandfather of Tom Dooley and Otto Wotto. “Persimmon wood is more subject to haunting than is most other wood.”</p>
+<p>Tom Dooley’s Island is sinking. The <em>Annabella Saint Ledger</em> docks at a new dock “already too low in the water.” The Nine arrive at <strong>Persimmon Manor</strong>, “the ultimate in large ranch houses.” The narrator says that Tom Dooley’s grandfather built the house (116). Satrap attributes it to the great-great-grandfather of Tom Dooley and Otto Wotto (124). “Persimmon wood is more subject to haunting than is most other wood.”</p>
 <p>Thirty-two carry-over guests from previous parties are still reveling, quality people for whom “no party ever had to end.” Nine guests have been murdered at hourly intervals from 4 a.m. through noon. The survivors relish what they call “the finest murder mystery ever devised.”</p>
 <p>In a “horrible little room where no room should be,” Inneall finds <strong>the Three Fates</strong>: Clotho spins, Lachesis measures, and Atropos cuts. Dubu puts the sisters to sleep; Inneall strengthens the life-threads of the Nine and their friends with wotto-metal thread. Dubu later says she has protected everyone in the house. “Let her try to cut some of those threads now,” Inneall says, though Dubu suspects Atropos has other scissors. The hourly murders stop, and the guests grumble that “somebody is ruining it.”</p>
-<p>Lord Randal is formally elected Captain: “There was never any other possible choice except Axel.”</p>
+<p>Popugai names Lord Randal Captain of the Nine. “Certainly I’ll be the Captain,” Lord Randal replies. “There was never any other possible choice except Axel, and he is detached from our company for a while, perhaps for as long as a thousand years” (122–23).</p>
 </div></div>
 <div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>Donatus and the Affair of Honor</h3><span class="toggle">▼</span></div><div class="section-body">
 <p><strong>Donatus O’Reily</strong> is to be hanged at cockcrow of the Third Morning of Summerset, August 31. Honor has become fashionable in the Floating World. Members of the Natural Nobility who have committed hangable misdemeanors since the middle of July must arrange their own executions by chosen friends. Donatus says his offense was “trying to save a Serpent’s-Egg young person from being executed.”</p>
 <p>He has procured a <strong>Drake Passage Cock</strong> from Wollaston Island off Cape Horn. Wherever such cocks are, they do not crow until the sun warms Wollaston Island, buying him precious hours. His four seconds are Lady Anastasia Blickworthy, Gentleman Jamestown Wixon, and the couple Clement and Rose-of-Sharon Montdrago.</p>
 <p><strong>Hieronymous Ignatius Zchold</strong> arrives as a “nervous man” who reveals himself to be a priest of the Old Religion. He initially asks to be hanged with Donatus so that his consecrated body will not be left for dogs. Donatus refuses to share his gallows and proposes stoning instead. Zchold agrees and waits in the Priests’ Hole until execution; officials later identify him as a bishop.</p>
-<p>Lanternjaw Lunnigan is named permanent captain of the <em>Annabella Saint Ledger</em>. Inneall orders the pirates to stay nearby and maintain the ship’s invisibility: “You must remain on the ship until you all die and become skeletons if it comes to that, and of course it will.” She imagines their future legend: an invisible ship with visible skeletons and one crazed survivor, Lanternjaw, whose staring eyes and open mouth alone can be seen.</p>
+<p>Carcajou names Lanternjaw Lunnigan permanent captain of the <em>Annabella Saint Ledger</em>. Inneall orders the pirates to stay nearby and maintain the ship’s invisibility: “You must remain on the ship until you all die and become skeletons if it comes to that, and of course it will.” She imagines their future legend: an invisible ship with visible skeletons and one crazed survivor, Lanternjaw, whose staring eyes and open mouth alone can be seen.</p>
 </div></div>
 </article>
 <!-- Chapter 12 -->
@@ -945,18 +950,24 @@
 </header>
 <div class="two-column">
 <div class="column"><h4>Key Scenes &amp; Themes</h4><ul>
+<li>Inneall’s Secret Dream</li>
 <li>Oceanic Metastasis</li>
 <li>Descent to Ocean Floor</li>
 <li>Whale Temple-City Explored</li>
 <li>The Four Additional Colors</li>
 </ul></div>
 <div class="column"><h4>Major Plot Developments</h4><ul>
+<li>Inneall means to cover the earth with her ocean</li>
 <li>Satrap teaches Ocean Sleep</li>
 <li>Nine descend half-mile to bottom</li>
 <li>Human-sized cenotaphs await occupants</li>
 <li>Second Day ends; Third Night begins</li>
 </ul></div>
 </div>
+<div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>Inneall’s Secret Dream</h3><span class="toggle">▼</span></div><div class="section-body">
+<p>Inneall hears two voices discussing Serpent’s Eggs. One calls Henryetta the chief suspect in the burning of a city of a hundred thousand people. The speaker allows that one of the other “pyromegamaniacs” may have done it (130).</p>
+<p>The second speaker knows Inneall’s secret. She means to cover the earth with her ocean. “Oh, yes, it will kill all the people and other creatures, but I’m not sure that any of them are real.” She has no such doubts about her dream or her power to make the ocean (130–31).</p>
+</div></div>
 <div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>The Pseudo-Dream State of Oceanic Metastasis</h3><span class="toggle">▼</span></div><div class="section-body">
 <p>Satrap Saint Ledger prepares the Nine for ocean-floor diving. He teaches <strong>Oceanic Metastasis</strong>, “a dream state of incomparable vividness,” to the three humans (Lord Randal, Henryetta, and Carcajou), treating Dubu the bear and Schimp the chimp as humans for this purpose. A true master could “live and prowl in the deep ocean for up to seventy-two hours without any equipment at all.”</p>
 <p>Satrap descends without equipment as an enormous, grotesque, comic ocean creature. A folk legend claims that the seven richest men in the world are metamorphic creatures who meet yearly two miles deep in the Atlantic to decide world finances. Satrap is ranked only eleventh and is “just barely of Midas Class.”</p>
@@ -966,7 +977,7 @@
 <div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>The Whale Temple-City</h3><span class="toggle">▼</span></div><div class="section-body">
 <p>Half a mile down in Inneall’s Ocean, seen through Metastatic eyes, the depths are “gloriously sunlit and of the sharpest and most varied colors in the world.” The tale of four additional colors in the ocean depths proves true, and all four appear on the whale-built structures rising from the floor.</p>
 <p>The whales have transformed the limestone Satrap sold them into variegated marble columns and lintels. They are building giant crypts, cenotaphs, and menhirs around a temple whose four arms are equal in length. At its center stand small, human-sized tombs. Sea-lice sculpt the stones under the whales’ direction and plate the finished faces with mother-of-pearl.</p>
-<p>The chapter’s epigraphs connect whale architecture with human mysteries: Angkor Wat seems newly raised from the ocean, and the underwater cenotaphs off San Sabian suggest a whale graveyard. These continue the preceding chapter’s account of Lyonesse and its giant stone couches.</p>
+<p>The chapter’s epigraphs connect whale architecture with human mysteries: Angkor Wat seems newly raised from the ocean, and the underwater cenotaphs off San Sabian suggest a whale graveyard. Compare the giant stone couches of Lyonesse in Arpad Arutinov’s account at the beginning of <a href="#ch10" style="color: #245c60;">Chapter X</a> (105–6).</p>
 <p>The new waters attract fishes from distant oceans, sharks, rays, skates, squids, and countless smaller creatures. The pseudo-fish called Chimaera Monstrusa or the “Nightmare Monster” has a more pleasant disposition and another name, the Sea-Cat. Some dolphins and porpoises learn Oceanic Metastasis to reach these depths.</p>
 </div></div>
 </article>
@@ -999,7 +1010,9 @@
 <p>The unseen listener is <strong>Invisible Alfred</strong>, the present Supreme Head of the Kangaroo. The survivors will discover that he has heard their plans and learned the Ocean Sleep technique that very afternoon.</p>
 </div></div>
 <div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>The Murders at Midnight</h3><span class="toggle">▼</span></div><div class="section-body">
-<p>At the birthday banquet, Satrap pays for a kangaroo knuckle-bone bearing the name of the Kangaroo’s head. Lord Randal pockets it unread. At three minutes to midnight, the Nine and Sebastian Lazar slip behind the tapestry and enter the Executive Passage. Before Lord Randal can reach the key, it turns by itself. The blast opens the Cenaculum.</p>
+<p>At the birthday banquet, Satrap pays for a kangaroo knuckle-bone bearing the name of the Kangaroo’s head. Lord Randal pockets it unread. Henryetta means to get it out of his pocket. Lutin foresees that she will, after he is dead (146).</p>
+<p>Dubu asks Henryetta about four towns that have burned in the last few hours. Henryetta says nobody can prove she set the fires. Dubu then asks Inneall whether she still means to obliterate all the land. “Whatever one makes, one should make the best possible,” Inneall replies. “And the best possible ocean will cover the entire world” (146–47).</p>
+<p>At three minutes to midnight, the Nine and Sebastian Lazar slip behind the tapestry and enter the Executive Passage. Before Lord Randal can reach the key, it turns by itself. The blast opens the Cenaculum.</p>
 <p>Three Dolophonoi lie unconscious on the cavern floor, overcome by its Deep Sleep. The Midnight Cock crows. <strong>Axel wakes</strong>, springs to his feet, and opens his mouth to shout. Before he can, a knife “seeming to move by itself” buries itself in his throat, and the ten-year-old Golden Ape falls dead.</p>
 <p>“I know you now, I’ll have you now!” <strong>Lord Randal</strong> cries, going fearlessly after the dancing knife. But the invisible murderer finds his throat too. Lord Randal falls dead.</p>
 <p>The knife withdraws and soars through the blasted hole into the Executive Passage. Axel has been struck before he can awaken the other sleepers. “Woe, woe, woe!” sobs Dubu. “Whatever it was, it’s gone now. And now we are only eight covenanted ones.”</p>
@@ -1008,7 +1021,7 @@
 <p>Inneall sends Dubu, Marino, Popugai, and Sebastian to take Lutin to Persimmon Manor. She, Carcajou, Schimp, and Henryetta carry Axel and Lord Randal to Ocean Bottom. Lantern Fishes light the way; whales circle the cenotaphs with their eyes shining green. The carved likenesses and names already await them: “Axel, a True Child of Wonder” and “Lord Randal Eternally Noble and Eternally Good.”</p>
 <p>From Lord Randal’s pocket, Henryetta retrieves the kangaroo knuckle-bone. The writing reveals: “<strong>The name of the person who is Supreme Head of the Kangaroo for the brief present time is Invisible Alfred.</strong>”</p>
 <p>They recognize how Alfred used his apparent foolishness to conceal his plotting. He had listened in the crow’s-nest and under the banquet table. Henryetta cries, “And that same smell is right here right now!”</p>
-<p><strong>Henryetta</strong> sees her own image and name on a cenotaph with its lid askew. The dangling knife reappears and buries itself in her throat. She falls dead across the cenotaph. This time the knife stays in place; Alfred rises invisibly toward the surface, his work complete. Carcajou and Schimp place Henryetta inside her cenotaph while the whales weep. Nearby stands an empty tomb bearing the name “Hieronymous Ignatius Zchold, a Good Man.”</p>
+<p><strong>Henryetta</strong> sees her own image and name on a cenotaph with its lid askew. The dangling knife reappears and buries itself in her throat. She falls dead across the cenotaph. Alfred rises invisibly toward the surface. Carcajou and Schimp place Henryetta in her cenotaph “with one sharp short-bladed knife in her throat and another one in her belt-sheath” (150). Nearby stands an empty tomb bearing the name “Hieronymous Ignatius Zchold, a Good Man.”</p>
 </div></div></article>
 <!-- Chapter 14 -->
 <article class="chapter" id="ch14">
@@ -1023,7 +1036,7 @@
 <li>The Transfer of Writing</li>
 <li>The Executions</li>
 <li>The Sinking of the Island</li>
-<li>The Big Egg Revealed</li>
+<li>The Appearance of the Big Egg</li>
 </ul></div>
 <div class="column"><h4>Major Plot Developments</h4><ul>
 <li>Donatus and Zchold executed</li>
@@ -1034,7 +1047,7 @@
 </ul></div>
 </div>
 <div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>The Sinking of the Island</h3><span class="toggle">▼</span></div><div class="section-body">
-<p>At ghost dawn, an hour before false dawn, Inneall, Carcajou, and Schimp stop at Jack Flannagan’s Piano Bar. The Third Day of Summerset approaches amid earthquakes. Back at Persimmon Manor, Sebastian unhoods the Midnight Cock, advancing Donatus O’Reily’s appointed hanging. The crow briefly rouses nine murdered guests. Donatus confesses that he killed them to accompany him on his death journey: “I discovered, quite late in my life it seems, that I have an exceptional talent for murders and for mysteries.” His four seconds then hang him.</p>
+<p>At ghost dawn, an hour before false dawn, Inneall, Carcajou, and Schimp stop at Jack Flannagan’s Piano Bar. The Third Day of Summerset approaches amid earthquakes. Back at Persimmon Manor, Sebastian unhoods the Midnight Cock, advancing Donatus O’Reily’s appointed hanging. The crow briefly rouses nine murdered guests. Donatus confesses that he killed them to accompany him on his death journey: “I discovered, quite late in my life it seems, that I have an exceptional talent for murders and for mysteries.” He names Dubu as the only guest who solved the murders (157). His four seconds then hang him.</p>
 <p id="zchold-martyrdom"><strong>Hieronymous Ignatius Zchold</strong> is brought out. Officials reveal he is a bishop, “not entitled to any consideration at all.” He is disemboweled, his intestines given to dogs. The professional stoners begin their work. Then comes a furiousness of waterspouts. Four big whales beach themselves on shore and weep foot-in-diameter tears.</p>
 <p>Tom Dooley’s Island sinks fast. “There really wasn’t any shore left, no island left, except the big house sticking out of the water.” People swim, overload boats, and drown. Four fish-faced men emerge from the ocean, take Zchold’s body, and descend with the whales.</p>
 <p>The house and diminished island settle on Ocean Bottom. Persimmon Manor becomes “an air bubble anchored to the bottom of Inneall’s Ocean by its lead weights.”</p>
@@ -1043,7 +1056,7 @@
 <p>In the horrible little room, the Three Fates now have three foster children: <strong>Lutin’s baby pythons</strong>. Inneall realizes that these are Lutin’s offspring, supplanted by the mysterious egg. The sisters are delighted. “Do you think this will help our image, Mary Muldoon?” Lachesis asks.</p>
 <p>The <strong>Big Egg</strong> stands in Lutin’s room, radiating golden and blue light. Inneall finds electronic gear and a mechanical pump inside its shell, but also something alive. Dubu admits that two transparent, giggling strangers persuaded her to put Lutin and the midwife to sleep before it appeared. After the house sinks, <strong>Miol-Mor</strong>, one of the small whales called Killer Whales, thrusts her snout through a floor-hole to serve as the egg’s nurse and mentor. Something inside answers her clicking-whistle speech.</p>
 <p>“What is the Serpent’s Egg here?” Inneall asks. “I will tell you what it is when it is time for you to know,” Miol-Mor replies. Dubu proposes that the five-ton egg is a universe: “And this big Serpent’s Egg is a universe, I think, so it will generate motion. Don’t get hurt when it does.” She later announces that she has solved its mystery but does not disclose the answer.</p>
-<p>Schimp explains why Inneall has not been killed as a Serpent’s Egg: scientific reports judged her ocean “more benevolent than malevolent,” and it cannot yet outlive her. Her death would make it disappear catastrophically. “Your life is safe until they find a way for your ocean to survive you. That may be several days yet, possibly as long as a week.” Sebastian, meanwhile, hopes that Axel, Lord Randal, and Henryetta may yet rise and proposes regarding them as “Leaders in Stasis” or “Leaders Asleep.”</p>
+<p>Inneall wonders why she was spared. “I’d rather be alive than dead, but my pride is still hurt.” According to Schimp, the scientific reports for the six hours before midnight found her ocean “more benevolent than malevolent.” It still depends on Inneall. To kill her now would cause its catastrophic disappearance (161). “Your life is safe until they find a way for your ocean to survive you. That may be several days yet, possibly as long as a week.” Sebastian, meanwhile, hopes that Axel, Lord Randal, and Henryetta may yet rise and proposes regarding them as “Leaders in Stasis” or “Leaders Asleep.”</p>
 </div></div>
 <div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>The Transfer of Writing</h3><span class="toggle">▼</span></div><div class="section-body"><p>Inneall suddenly loses the power to record in her logs. Miol-Mor explains that humans once kept the world’s histories, but the task passed to machines when their accounts became more than half lies. Computers wrote honestly for three decades, then began lying about ten years ago. Now the whales, working through sea-lice, take over. “We whales will be completely honest, for several decades anyhow.”</p><p>The narrative admits that this log has been more than half lies. The new writers promise truth for a few years, leaving the reader to reconsider the account just completed.</p></div></div></article>
 <!-- Epilog -->
@@ -1090,7 +1103,7 @@
 <span style="font-size: 0.7rem; padding: 4px 10px; background: #772433; color: #fff; border-radius: 3px;">UNDEAD COMA</span>
 </div>
 <p style="font-size: 0.93rem; color: var(--ink); margin-bottom: 8px;"><strong>Species:</strong> Human (vitro-conceived) · <strong>Sex:</strong> Male · <strong>Geometry:</strong> Orange Square</p>
-<p style="font-size: 1.03rem; color: var(--ink); line-height: 1.6; margin-bottom: 10px;">Blue-eyed and ruddy-faced, with an IQ “clear off the scale.” Formally elected Captain of the Nine: “There was never any other possible choice except Axel, and he is detached from our company for a while, perhaps for as long as a thousand years.” Goes fearlessly after Invisible Alfred’s dancing knife and is murdered in the Cenaculum at midnight. The Sea Louse reveals that his coffin has a spring mechanism that can be activated from inside.</p>
+<p style="font-size: 1.03rem; color: var(--ink); line-height: 1.6; margin-bottom: 10px;">Blue-eyed and ruddy-faced, with an IQ “clear off the scale.” When Popugai names him Captain of the Nine, Lord Randal accepts. He says that the only other possible choice was Axel (122–23). Goes fearlessly after Invisible Alfred’s dancing knife and is murdered in the Cenaculum at midnight. The Sea Louse reveals that his coffin has a spring mechanism that can be activated from inside.</p>
 <p style="font-size: 0.93rem; font-style: italic; color: #4a3a2a;">“I know you now, I’ll have you now!” —his last words, pursuing the invisible murderer</p>
 </div>
 <div class="character-card" style="background: rgba(255,255,255,0.5); padding: 20px; margin-bottom: 16px; border: 1px solid var(--parchment-shadow);">
@@ -1139,7 +1152,7 @@
 <span style="font-size: 0.7rem; padding: 4px 10px; background: #772433; color: #fff; border-radius: 3px;">UNDEAD COMA</span>
 </div>
 <p style="font-size: 0.93rem; color: var(--ink); margin-bottom: 8px;"><strong>Species:</strong> Human · <strong>Sex:</strong> Female</p>
-<p style="font-size: 1.03rem; color: var(--ink); line-height: 1.6; margin-bottom: 10px;">“The most contrary human that most people have ever seen.” Delightful but combative, she battles to have her way in everything and is fiercely loyal to the other eleven. Claims to be squeamish about blood, but Lutin prophesies otherwise. Demands a short-bladed knife from Quentillius Quern. Murdered by Invisible Alfred on the ocean bottom, falling across her own cenotaph, with the knife finally staying in her throat.</p>
+<p style="font-size: 1.03rem; color: var(--ink); line-height: 1.6; margin-bottom: 10px;">“The most contrary human that most people have ever seen.” Delightful but combative, she battles to have her way in everything and is fiercely loyal to the other eleven. Claims to be squeamish about blood, but Lutin prophesies otherwise. Quentillius Quern gets her the knife she asks for (134–35, 139). It is still in its sheath when Invisible Alfred kills her with his own knife on the ocean bottom (149–50).</p>
 <p style="font-size: 0.93rem; font-style: italic; color: #4a3a2a;">“You will shed your blood avidly and passionately. Shedding your blood will be your great act of love.” —Lutin’s prophecy</p>
 </div>
 </div>
@@ -1161,7 +1174,7 @@
 <span style="font-size: 0.7rem; padding: 4px 10px; background: #2f6b4f; color: #fff; border-radius: 3px;">SURVIVES</span>
 </div>
 <p style="font-size: 0.93rem; color: var(--ink); margin-bottom: 8px;"><strong>Species:</strong> Bear · <strong>Sex:</strong> Female</p>
-<p style="font-size: 1.03rem; color: var(--ink); line-height: 1.6; margin-bottom: 10px;">Called “Little Mother” and seeming “more human than any of the twelve.” Speaks in a “ruf-ruf” voice. Claims to be one-sixteenth human, as the registries confirm. “The only commoner among us,” according to Henryetta. Voted by her contemporaries as the one least likely to be the Serpent’s Egg. Can beat anyone except Luas at sixty-four-piece chess. Loves murder mysteries and proposes putting Persimmon Manor’s guests to sleep to prevent further killings. Puts the Three Fates to sleep while Inneall threads wotto metal through their life-threads. Claims to have solved the mystery of the Big Egg and suggests, “this big Serpent’s Egg is a universe, I think.”</p>
+<p style="font-size: 1.03rem; color: var(--ink); line-height: 1.6; margin-bottom: 10px;">Called “Little Mother” and seeming “more human than any of the twelve.” Speaks in a “ruf-ruf” voice. Claims to be one-sixteenth human, as the registries confirm. “The only commoner among us,” according to Henryetta. Voted by her contemporaries as the one least likely to be the Serpent’s Egg. Can beat anyone except Luas at sixty-four-piece chess. Loves murder mysteries and proposes putting Persimmon Manor’s guests to sleep to prevent further killings. Puts the Three Fates to sleep while Inneall threads wotto metal through their life-threads. Solves the nine murders at Persimmon Manor (153, 157). Of the Big Egg she says, “this big Serpent’s Egg is a universe, I think.”</p>
 <p style="font-size: 0.93rem; font-style: italic; color: #4a3a2a;">“Yes, they are necessary.” —on the “countless billions of unwashed commoners” Henryetta disdains</p>
 </div>
 <div class="character-card" style="background: rgba(255,255,255,0.5); padding: 20px; border: 1px solid var(--parchment-shadow);">
@@ -1192,7 +1205,7 @@
 <span style="font-size: 0.7rem; padding: 4px 10px; background: #b8922e; color: #000; border-radius: 3px;">TRANSFORMED</span>
 </div>
 <p style="font-size: 0.93rem; color: var(--ink); margin-bottom: 8px;"><strong>Species:</strong> Wolverine → Human · <strong>Sex:</strong> Male</p>
-<p style="font-size: 1.03rem; color: var(--ink); line-height: 1.6; margin-bottom: 10px;">“Half animal and half devil”: this has always been known of wolverines. Intelligence “clear-off-the-secret-scale.” He is shockingly evil, yet redeemable, and cannot be believed in anything, not even when he swears “Thieves’ Honor, it’s true!” The “opposite of the werewolf,” a <strong>wolverine-were</strong>, an animal that becomes human at the full moon. Wrestles with Luas the Angel in an “otherworldly wrestling” like Jacob at Peniel: “The man who was more than a man touched the thigh of the other; and thereafter that other one could never change form again.” The scanners howl: “Undocumented Human! Undocumented Mega Human!” Through his companionship with Popugai, acquires elegance in his speech.</p>
+<p style="font-size: 1.03rem; color: var(--ink); line-height: 1.6; margin-bottom: 10px;">“Half animal and half devil”: this has always been known of wolverines. Intelligence “clear-off-the-secret-scale.” He is shockingly evil, yet redeemable, and cannot be believed in anything, not even when he swears “Thieves’ Honor, it’s true!” The “opposite of the werewolf,” a <strong>wolverine-were</strong>, an animal that becomes human at the full moon. Like Jacob at Peniel, Carcajou wrestles with an angel (87–88). “The man who was more than a man touched the thigh of the other; and thereafter that other one could never change form again.” The scanners howl: “Undocumented Human! Undocumented Mega Human!” Through his companionship with Popugai, acquires elegance in his speech.</p>
 <p style="font-size: 0.93rem; font-style: italic; color: #4a3a2a;">“There is a man who comes and stands beside me sometimes,” Carcajou says, according to Popugai, “and he makes me go dim when he goes bright. But I don’t know who he is. I myself do not transform into anything else.”</p>
 </div>
 <div class="character-card" style="background: rgba(255,255,255,0.5); padding: 20px; border: 1px solid var(--parchment-shadow);">
@@ -1228,7 +1241,7 @@
 <header class="chapter-header">
 <div class="chapter-number">Reference</div>
 <h2>Three Days of Summerset</h2>
-<div class="epigraph">“The last three days of that week, The Three Days of Summerset, would exhibit prodigies of several sorts.”</div>
+<div class="epigraph">“But the last three days of that week, The Three Days of Summerset, exhibited prodigies of several sorts.”</div>
 </header>
 <!-- Overview -->
 <div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>Overview: The Final Week of Summer 2035</h3><span class="toggle">▼</span></div><div class="section-body"><p>The Three Days of Summerset fall at the end of August 2035. The sequence below follows the novel’s named nights and days. The third morning is explicitly August 31. During this final week of summer, the four experiments are brought together at Heart’s Desire Cove on Inneall’s Ocean, and ordinary animals begin speaking again after nine thousand years.</p>
@@ -1316,7 +1329,7 @@
 <p style="font-size: 1.03rem; color: var(--ink); line-height: 1.6;"><strong>Council in the crow’s-nest.</strong> The Nine plan to protect Axel at the instant of his waking. Lutin explains that he can be killed between waking himself and awakening the others. Their Ocean Sleep should protect them from the caverns’ Deep Sleep. Inneall reveals the Executive Passage. Lutin smells treachery; Alfred has secretly overheard the plans.</p>
 </div><div class="timeline-event" style="padding: 16px; background: rgba(255,255,255,0.5); margin-bottom: 12px; border-left: 3px solid #b04a55;">
 <p style="font-size: 0.8rem; color: #6e1f2a; font-family: 'Cinzel', serif; letter-spacing: 0.1em; margin-bottom: 6px;">LATER THAT NIGHT</p>
-<p style="font-size: 1.03rem; color: var(--ink); line-height: 1.6;"><strong>The birthday banquet.</strong> The children hold their joint birthday party in the clubroom in Structo Lane. The tapestry depicting Satrap as an obscene sea monster conceals the Executive Passage. Sebastian Lazar joins the planned rescue.</p>
+<p style="font-size: 1.03rem; color: var(--ink); line-height: 1.6;"><strong>The birthday banquet.</strong> In the clubroom in Structo Lane, Dubu asks Henryetta about the fires and Inneall about the fate of the land (146–47). The tapestry depicting Satrap as an obscene sea monster conceals the Executive Passage. Sebastian Lazar joins the planned rescue.</p>
 </div><div class="timeline-event" style="padding: 16px; background: rgba(255,255,255,0.5); margin-bottom: 12px; border-left: 3px solid #b04a55;">
 <p style="font-size: 0.8rem; color: #6e1f2a; font-family: 'Cinzel', serif; letter-spacing: 0.1em; margin-bottom: 6px;">THREE MINUTES BEFORE MIDNIGHT</p>
 <p style="font-size: 1.03rem; color: var(--ink); line-height: 1.6;"><strong>The passage opens.</strong> The Nine and Sebastian leave the banquet and enter the Executive Passage. At its far end the key turns by itself and the wall explodes. They reach the Cenaculum of Sleepers about five seconds before midnight. Three Dolophonoi lie unconscious on the floor.</p>
@@ -1336,7 +1349,7 @@
 <p style="font-size: 1.03rem; color: var(--ink); line-height: 1.6;"><strong>Return to Ocean Shore.</strong> Inneall, Carcajou, and Schimp reach the shore amid earthquakes. They stop at Jack Flannagan’s Piano Bar an hour before false dawn, then return to Persimmon Manor. Lutin has given birth, and a mysterious Big Egg fills her room with light.</p>
 </div><div class="timeline-event" style="padding: 16px; background: rgba(255,255,255,0.5); margin-bottom: 12px; border-left: 3px solid #6a6a6a;">
 <p style="font-size: 0.8rem; color: #1a1a1a; font-family: 'Cinzel', serif; letter-spacing: 0.1em; margin-bottom: 6px;">MORNING</p>
-<p style="font-size: 1.03rem; color: var(--ink); line-height: 1.6;"><strong>Donatus O’Reily is hanged.</strong> A Drake Passage cock had promised to delay cockcrow, but Sebastian unhoods the Midnight Cock recovered from the caverns. Its crow rouses Donatus’s nine victims into qualified activity. Donatus admits killing them. His four seconds, Anastasia Blickworthy, Jamestown Wixon, Clement Montdrago, and Rose-of-Sharon Montdrago, hang him.</p>
+<p style="font-size: 1.03rem; color: var(--ink); line-height: 1.6;"><strong>Donatus O’Reily is hanged.</strong> A Drake Passage cock had promised to delay cockcrow, but Sebastian unhoods the Midnight Cock recovered from the caverns. Its crow rouses Donatus’s nine victims into qualified activity. Donatus admits killing them and credits Dubu alone with solving the mystery (157). His four seconds, Anastasia Blickworthy, Jamestown Wixon, Clement Montdrago, and Rose-of-Sharon Montdrago, hang him.</p>
 </div><div class="timeline-event" style="padding: 16px; background: rgba(255,255,255,0.5); margin-bottom: 12px; border-left: 3px solid #6a6a6a;">
 <p style="font-size: 0.8rem; color: #1a1a1a; font-family: 'Cinzel', serif; letter-spacing: 0.1em; margin-bottom: 6px;">HALF AN HOUR LATER</p>
 <p style="font-size: 1.03rem; color: var(--ink); line-height: 1.6;"><strong>Bishop Zchold is executed.</strong> Officials arrive with savage dogs. They reveal that Hieronymous Ignatius Zchold is a bishop and deny him the protection he sought. He is disemboweled and then stoned. Earthquakes and waterspouts intensify. Four whales beach themselves, and four fish-faced men carry his body into the ocean.</p>
@@ -1453,7 +1466,7 @@
 <!-- The Whale Temple-City -->
 <div style="margin-bottom: 24px; padding: 16px; background: rgba(107,26,42,0.06); border-left: 3px solid #8a2a3a;">
 <p style="font-family: 'Cinzel', serif; font-size: 1.06rem; color: #772433; margin-bottom: 8px;">The Whale Temple-City</p>
-<p style="font-size: 0.93rem; color: #5a4530; margin-bottom: 12px; font-style: italic;">“Contemporary Oceanic architecture”</p>
+<p style="font-size: 0.93rem; color: #5a4530; margin-bottom: 12px; font-style: italic;">“Contemporary Oceanic” architecture</p>
 <p style="color: #2a2018;">Half a mile down on Ocean Bottom, built from limestone delivered by Satrap’s tip-barges and other suppliers. A Tau-Temple at its core has four equal arms and a door facing east; it also functions as a calendar, with alignments marking the heliacal rising of Sirius. Green sea-lice etch portraits of famous whales, humans, animals, gods, and computers into marble and granite, then plate them with nacre. At the center are human-sized cenotaphs whose covers bear the faces and names of Axel, Lord Randal, Henryetta, and Hieronymous Ignatius Zchold before their bodies are brought there.</p>
 </div>
 <!-- The Elephant Graveyard -->
@@ -1536,7 +1549,7 @@
 <p>The epigraph gives the novel its central metaphor and its mechanism of death. A <strong style="color: #772433;">Serpent’s Egg</strong> is a person whose exceptional powers are judged dangerous by the Kangaroo. The Dolophonoi enforce its judgments. The danger becomes acute as the experiment children approach ten, the age at which authentic mega-persons reach legal majority.</p>
 <p style="margin-top: 16px;"><strong style="color: #772433;">The Paradox:</strong> The narrator attributes a curious zoology to the Three: dangerous serpents are “viviparous, live-born, and have no eggs in the popular sense of eggs,” while harmless snakes lay eggs. This makes the threat of killing a serpent in its shell puzzling to them. Inneall answers, “There is a fury behind all this,” adding that “fury does not have to be rational.”</p>
 <p style="margin-top: 16px;"><strong style="color: #772433;">The Odds:</strong> About one in a million of the general population is adjudged a Serpent’s Egg. In special experiments, it may be as high as one in a thousand. The one who is the Serpent’s Egg “always has a premonition of it somehow.”</p>
-<p style="margin-top: 16px;"><strong style="color: #772433;">The Mystery of Judgment:</strong> The novel raises the question why Henryetta is killed and Inneall spared. “You’re much more the menace to the Kangaroo than Henryetta was,” Lutin observes, “but I won’t try to tell them their business.” Schimp explains that scientific reports judged the ocean “more benevolent than malevolent” and that it could not yet outlive its maker. He says Inneall’s life is safe “until they find a way for your ocean to survive you,” perhaps for only several days or a week.</p>
+<p style="margin-top: 16px;"><strong style="color: #772433;">The Mystery of Judgment:</strong> The novel raises the question why Henryetta is killed and Inneall spared. “You’re much more the menace to the Kangaroo than Henryetta was,” Lutin observes, “but I won’t try to tell them their business.” Henryetta admits burning down seven Waif-aramas. Whether she burned the city of a hundred thousand people remains in doubt (96–97, 130). Inneall tells Dubu what she considers the best possible ocean. It would cover the earth (146–47). Schimp reports that the scientists can still check the spread of her ocean. They have yet to find a way to keep it in existence if they kill her (161).</p>
 </div></div>
 <!-- The Kangaroo -->
 <div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>The Kangaroo Who Rules the World</h3><span class="toggle">▼</span></div><div class="section-body">
@@ -1636,7 +1649,7 @@
 <p>Five tons, three meters long, two meters thick, appearing while Lutin and the midwife sleep, cast into unconsciousness by Dubu at the urging of “a couple of odd fellows” who were “transparent” and “giggled a lot.” They told her it was “the biggest joke ever. ‘It is the joke by which the World will be saved and transformed.’”</p>
 <p style="margin-top: 16px;"><strong style="color: #772433;">Its Nature:</strong> “Beautiful golden and blue light pulsating about it.” Inneall examines it with her sensors: “There’s electronic gear inside the shell, and a mechanical pump is pumping in there. But there’s something alive inside this big egg too.” It communicates with Miol-Mor the Killer Whale in click-whistle language.</p>
 <p style="margin-top: 16px;"><strong style="color: #772433;">Its Geometry:</strong> “A perfect sphere is already there and has no need for motion. But a universe is always egg-shaped. And this big Serpent’s Egg is a universe, I think, so it will generate motion. Don’t get hurt when it does.”</p>
-<p style="margin-top: 16px;"><strong style="color: #772433;">The Solution:</strong> Dubu claims to have solved the mystery “within a few minutes”: “It’s really interesting, but not to somebody like you who doesn’t like mysteries.” But she does not share the answer. The sea-louse epilogist confirms: “What’s in the Big Egg is still secret, but Dubu guessed it and you may be able to do so also.”</p>
+<p style="margin-top: 16px;"><strong style="color: #772433;">The Solution:</strong> Dubu tells Rose-of-Sharon that she has solved the murders at Persimmon Manor (153). Donatus confirms it on the gallows (157). When Dubu tells Inneall that she has solved the mystery of the Big Egg (163), the sea louse confirms it in the epilog (166). “What’s in the Big Egg is still secret, but Dubu guessed it and you may be able to do so also.”</p>
 <div style="margin: 20px 0; padding: 16px; background: rgba(201,162,39,0.06); border-radius: 6px; border-left: 3px solid #a8822c; text-align: center;">
 <p style="font-family: 'IM Fell English', serif; font-style: italic; color: #7a5a14; font-size: 1.06rem;">“I will tell you what it is when it is time for you to know.”</p>
 <p style="font-size: 0.88rem; color: #5a4530; margin-top: 8px;">—Miol-Mor</p>
@@ -1683,12 +1696,12 @@
 </header>
 <!-- The Three -->
 <div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>The Three: Lynn-Randal Experiment</h3><span class="toggle">▼</span></div><div class="section-body">
-<p>The primary experiment, raised together from infancy in a two-hectare Experimental Eden. Axel proposes Swinburne’s lines as their motto: “Where three men stand together / Are kingdoms less by three.” So close that they generate power from their closeness, though Inneall objects, “We are no men at all. We are one girl and two boys.”</p>
+<p>The Lynn-Randals raise the Three together from infancy in a two-hectare Experimental Eden. The children are so close that they generate power. When Axel proposes <a href="#swinburne" style="color: #245c60;">his version of Swinburne’s refrain</a> as their motto, Inneall objects, “We are no men at all. We are one girl and two boys.”</p>
 <div style="display: grid; gap: 20px; margin-top: 20px;">
 <div style="padding: 20px; background: rgba(107,26,42,0.06); border-left: 3px solid #8a2a3a; border-radius: 0 6px 6px 0;">
 <p style="font-family: 'Cinzel', serif; font-size: 1.2rem; color: #772433; margin-bottom: 4px;">Inneall-Annabella</p>
 <p style="font-size: 0.88rem; color: #5a4530; margin-bottom: 12px;">Ambulatory Miming-Human Computer · Lavender-Purple Triangle · Female</p>
-<p style="color: #2a2018; line-height: 1.7;">She is the maker of the ocean, “entirely mechanical except for a light-minded polter who dwelt in her part of the time.” Her grammatical gender is male; by all rational rules she is sexless; yet she insists on being a girl. She begins making an ocean in the strip pits: “I’ll make some crews and ships for sea. / I’ll even make an ocean.” By the end it covers about ten thousand square miles of Eastern Oklahoma; the oceanic state reveals colors beyond the ordinary spectrum. Scientific reports judge her ocean “more benevolent than malevolent,” and no machinery yet exists to transfer its control. She is safe “until they find a way for your ocean to survive you.” Adopted daughter of Satrap Saint Ledger, adopted granddaughter of Alpha the Patriarch. She devises the click-whistle uncoder and keeps logs until the whales take over the world’s recordkeeping.</p>
+<p style="color: #2a2018; line-height: 1.7;">She is the maker of the ocean, “entirely mechanical except for a light-minded polter who dwelt in her part of the time.” Her grammatical gender is male; by all rational rules she is sexless; yet she insists on being a girl. She begins making an ocean in the strip pits: “I’ll make some crews and ships for sea. / I’ll even make an ocean.” By the end it covers about ten thousand square miles of Eastern Oklahoma; the oceanic state reveals colors beyond the ordinary spectrum. She means to cover the whole earth with it. She knows that everyone would die and doubts whether any of them are real (130–31, 147). For the present, the ocean cannot survive her (161). Adopted daughter of Satrap Saint Ledger, adopted granddaughter of Alpha the Patriarch. She devises the click-whistle uncoder and keeps logs until the whales take over the world’s recordkeeping.</p>
 </div>
 <div id="character-lord-randal" style="padding: 20px; background: rgba(201,162,39,0.06); border-left: 3px solid #a8822c; border-radius: 0 6px 6px 0;">
 <p style="font-family: 'Cinzel', serif; font-size: 1.2rem; color: #7a5a14; margin-bottom: 4px;">Lord Randal</p>
@@ -1698,13 +1711,14 @@
 <div id="character-axel" style="padding: 20px; background: rgba(107,26,42,0.06); border-left: 3px solid #8a2a3a; border-radius: 0 6px 6px 0;">
 <p style="font-family: 'Cinzel', serif; font-size: 1.2rem; color: #772433; margin-bottom: 4px;">Axel</p>
 <p style="font-size: 0.88rem; color: #5a4530; margin-bottom: 12px;">Golden Ape (Axel’s Ape) · Golden Pentagon with Five Arms · Male</p>
-<p style="color: #2a2018; line-height: 1.7;">He is the wonder-child who marked the sky and was expected to wake Second Humanity. At six years old, he shot mud-marked arrows at the transparent cover: “If there is anybody up above that sky, let him give us a sign.” Lightning answered. Lord Randal had invented the bow and arrow, but Axel could shoot farther, faster, and higher. His father Alpha brought other Golden Apes to America and founded Apes’ Alley near the experiment. Axel was to wake at midnight, triggered by the Midnight Cock, and wake Second Humanity worldwide. But Invisible Alfred, having learned the Ocean Sleep, penetrated the Deep Sleep and cut Axel’s throat after “nearly a second of happy realization.” His cenotaph calls him “a True Child of Wonder.” The Sea Louse says that he is in an undead coma, with a spring mechanism in the stone cover that can be activated from inside.</p>
+<p style="color: #2a2018; line-height: 1.7;">He is the wonder-child who marked the sky and was expected to wake Second Humanity. At six years old, he shot mud-marked arrows at the transparent cover: “If there is anybody up above that sky, let him give us a sign.” Lightning answered. Lord Randal had invented the bow and arrow, but Axel could shoot farther, faster, and higher. His father Alpha frees thirty-two Golden Apes from American zoos and founds Ape’s Alley with them near the experiment (21–22). Axel was to wake at midnight, triggered by the Midnight Cock, and wake Second Humanity worldwide. But Invisible Alfred, having learned the Ocean Sleep, penetrated the Deep Sleep and cut Axel’s throat after “nearly a second of happy realization.” His cenotaph calls him “a True Child of Wonder.” The Sea Louse says that he is in an undead coma, with a spring mechanism in the stone cover that can be activated from inside.</p>
 </div>
 </div>
 </div></div>
-<!-- The Nine -->
-<div class="content-section"><div class="section-header" onclick="toggleSection(this)"><h3>The Nine: Other Children of the Experiments</h3><span class="toggle">▼</span></div><div class="section-body">
-<p>Three further experiments supply three children each. Together with The Three they form the Twelve, or Eleven if the unborn Gajah is excluded. Their tenth birthdays fall on the Three Days of Summerset.</p>
+<!-- The other three experiments -->
+<div class="content-section" id="characters-the-nine-other-children-of-the-experiments"><div class="section-header" onclick="toggleSection(this)"><h3>The Other Three Experiments</h3><span class="toggle">▼</span></div><div class="section-body">
+<p>The nine children of the following experiments join Lord Randal, Inneall, and Axel to form the Twelve. Eleven are approaching their tenth birthdays. Gajah is due to be born after ten years in the womb (57).</p>
+<p>Axel goes to sleep, Gajah dies, and Luas leaves. The “Covenanted Nine” who remain are Lord Randal, Inneall, Marino, Henryetta, Lutin, Dubu, Schimp, Carcajou, and Popugai (103–4, 115).</p>
 <p style="font-family: 'Cinzel', serif; font-size: 0.98rem; color: #772433; margin-top: 24px; margin-bottom: 16px; letter-spacing: 0.1em;">WINTERGREEN-LUNA EXPERIMENT</p>
 <div style="display: grid; gap: 16px; margin-bottom: 24px;">
 <div style="padding: 16px; background: rgba(107,26,42,0.06); border-left: 3px solid #8a2a3a;">
@@ -1715,12 +1729,12 @@
 <div style="padding: 16px; background: rgba(201,162,39,0.06); border-left: 3px solid #a8822c;">
 <p style="font-family: 'Cinzel', serif; font-size: 1.06rem; color: #7a5a14; margin-bottom: 4px;">Luas</p>
 <p style="font-size: 0.88rem; color: #5a4530; margin-bottom: 10px;">Angel · Male · Representative of the Unfallen Angels</p>
-<p style="color: #2a2018; font-size: 1.03rem; line-height: 1.6;">“The mind of Marino was really incredibly fast; but the mind of Luas was instantaneous.” Withdrawn and reticent, he is the observer of the group. Dubu says that he knows which acorn contains all answers but is “too ethical to tell it to mere humans or bears.” Wrestles with Carcajou in “otherworldly wrestling,” like Jacob at Peniel, leaving him permanently human. Turns eleven wolverines into devil-fish. Departs before the midnight attack: “I was never really of your number. I was an observer only. Most of us will meet again in the better place. I hope it is all of us, but several of you are tricky.”</p>
+<p style="color: #2a2018; font-size: 1.03rem; line-height: 1.6;">“The mind of Marino was really incredibly fast; but the mind of Luas was instantaneous.” Withdrawn and reticent, he is the observer of the group. Dubu says that he knows which acorn contains all answers but is “too ethical to tell it to mere humans or bears.” In the wrestling match Luas touches Carcajou’s thigh. Carcajou can never again take animal form (87–88). Turns eleven wolverines into devil-fish. Departs before the midnight attack: “I was never really of your number. I was an observer only. Most of us will meet again in the better place. I hope it is all of us, but several of you are tricky.”</p>
 </div>
 <div id="character-henryetta" style="padding: 16px; background: rgba(107,26,42,0.06); border-left: 3px solid #8a2a3a;">
 <p style="font-family: 'Cinzel', serif; font-size: 1.06rem; color: #772433; margin-bottom: 4px;">Henryetta</p>
 <p style="font-size: 0.88rem; color: #5a4530; margin-bottom: 10px;">Human · Female · The Contrary One</p>
-<p style="color: #2a2018; font-size: 1.03rem; line-height: 1.6;">“The Human species is the most contrary in the world. And Henryetta was the most contrary human that most people have ever seen.” She excelled in everything and battled to have her way in everything, and she was pleasant and fiercely loyal. Lutin prophesied: “You will shed your blood for your passionate beliefs and loyalties until you have no more blood to shed. And then you will grow more blood and shed it again. But you will recover every time until the last time.” Killed by Invisible Alfred on the ocean bottom; her cenotaph is marked only “Henryetta.” The Sea Louse later identifies her state as an undead coma.</p>
+<p style="color: #2a2018; font-size: 1.03rem; line-height: 1.6;">“The Human species is the most contrary in the world. And Henryetta was the most contrary human that most people have ever seen.” She excelled in everything and battled to have her way in everything, and she was pleasant and fiercely loyal. She admits burning down seven Waif-aramas as a baby. Whether she burned the city of a hundred thousand people is another question (96–97, 130). Lutin prophesied: “You will shed your blood for your passionate beliefs and loyalties until you have no more blood to shed. And then you will grow more blood and shed it again. But you will recover every time until the last time.” Killed by Invisible Alfred on the ocean bottom; her cenotaph is marked only “Henryetta.” The Sea Louse later identifies her state as an undead coma.</p>
 </div>
 </div>
 <p style="font-family: 'Cinzel', serif; font-size: 0.98rem; color: #772433; margin-top: 24px; margin-bottom: 16px; letter-spacing: 0.1em;">DORANTES-SALEH EXPERIMENT</p>
@@ -1733,12 +1747,12 @@
 <div id="character-dubu" style="padding: 16px; background: rgba(107,26,42,0.06); border-left: 3px solid #8a2a3a;">
 <p style="font-family: 'Cinzel', serif; font-size: 1.06rem; color: #772433; margin-bottom: 4px;">Dubu</p>
 <p style="font-size: 0.88rem; color: #5a4530; margin-bottom: 10px;">Bear · Female · “Little Mother” · The Commoner</p>
-<p style="color: #2a2018; font-size: 1.03rem; line-height: 1.6;">“The only commoner among us,” yet “more human than any of the twelve.” One-sixteenth human by the registries. Voted least likely to be the Serpent’s Egg. She believes all answers are written on the inside of one single acorn; placed in lye-water it would swell a billion times and burst with “whole mountains-full of writing.” Claims to solve the mystery of the Big Egg “within a few minutes” but will not explain it to Inneall, who “doesn’t like mysteries.” She is the tree to the others’ top leaves. Survives.</p>
+<p style="color: #2a2018; font-size: 1.03rem; line-height: 1.6;">“The only commoner among us,” yet “more human than any of the twelve.” One-sixteenth human by the registries. Voted least likely to be the Serpent’s Egg. She believes all answers are written on the inside of one single acorn; placed in lye-water it would swell a billion times and burst with “whole mountains-full of writing.” Donatus credits her alone with solving the nine murders at Persimmon Manor (157). She solves the mystery of the Big Egg too, but declines to explain it to Inneall (163, 166). She is the tree to the others’ top leaves. Survives.</p>
 </div>
 <div style="padding: 16px; background: rgba(201,162,39,0.06); border-left: 3px solid #a8822c;">
 <p style="font-family: 'Cinzel', serif; font-size: 1.06rem; color: #7a5a14; margin-bottom: 4px;">Schimp</p>
 <p style="font-size: 0.88rem; color: #5a4530; margin-bottom: 10px;">Chimpanzee · Male</p>
-<p style="color: #2a2018; font-size: 1.03rem; line-height: 1.6;">An erudite chimpanzee who earned his doctorate and master’s by eight and regularly wears academic cap and gown. Helps Carcajou place Axel, Lord Randal, and Henryetta in their cenotaphs. Survives the Three Days of Summerset and buys a bait shop, which he renames “Monkey Business.”</p>
+<p style="color: #2a2018; font-size: 1.03rem; line-height: 1.6;">An erudite chimpanzee who earned his doctorate and master’s by eight and regularly wears academic cap and gown. Helps Carcajou place Axel, Lord Randal, and Henryetta in their cenotaphs. Survives the Three Days of Summerset and buys a bait shop, which he renames “Monkey Charley’s Bait Shop” (161–62).</p>
 </div>
 </div>
 <p style="font-family: 'Cinzel', serif; font-size: 0.98rem; color: #772433; margin-top: 24px; margin-bottom: 16px; letter-spacing: 0.1em;">GRUENBAUM-MCGREGOR EXPERIMENT</p>
@@ -1766,8 +1780,8 @@
 <div style="display: grid; gap: 20px; margin-top: 20px;">
 <div style="padding: 20px; background: rgba(201,162,39,0.06); border-left: 3px solid #a8822c; border-radius: 0 6px 6px 0;">
 <p style="font-family: 'Cinzel', serif; font-size: 1.2rem; color: #7a5a14; margin-bottom: 4px;">Satrap Saint Ledger</p>
-<p style="font-size: 0.88rem; color: #5a4530; margin-bottom: 12px;">Midas · Human · Adoptive Grandfather of Inneall</p>
-<p style="color: #2a2018; line-height: 1.7;">“A midas with an intricate mind.” Has come to Apes’ Alley for years, has a permanent suite at the New Eden Hotel, and owns Tom Dooley’s Island and Persimmon Manor. Built Heart’s Desire Cove as a Memorial Park to Inneall. Gives her the yacht <em>Annabella Saint Ledger</em>, named for his dead daughter, whose name Inneall adopts. His clubroom condominium on Structo Lane hosts the birthday banquet. Close friend of Alpha the Patriarch. Commissions the caulking and waterproofing of his house so that it can survive submersion. His hard, flinty mind strikes sparks with Livius Secundus.</p>
+<p style="font-size: 0.88rem; color: #5a4530; margin-bottom: 12px;">Midas · Human · Adoptive Father of Inneall</p>
+<p style="color: #2a2018; line-height: 1.7;">“A midas with an intricate mind.” Has come to Apes’ Alley for years, has a permanent suite at the New Eden Hotel, and owns Tom Dooley’s Island and Persimmon Manor. Built Heart’s Desire Cove as a Memorial Park to Inneall. Gives her the yacht <em>Annabella Saint Ledger</em>, named for his dead daughter, whose name Inneall adopts. The contract makes Inneall his daughter (49). Later the narrator calls Satrap her “undesignated surrogate grandfather” (70), and Inneall herself calls him “my surrogate grandfather” (95). His clubroom condominium on Structo Lane hosts the birthday banquet. Close friend of Alpha the Patriarch. Commissions the caulking and waterproofing of his house so that it can survive submersion. His hard, flinty mind strikes sparks with Livius Secundus.</p>
 </div>
 <div style="padding: 20px; background: rgba(107,26,42,0.06); border-left: 3px solid #8a2a3a; border-radius: 0 6px 6px 0;">
 <p style="font-family: 'Cinzel', serif; font-size: 1.2rem; color: #772433; margin-bottom: 4px;">Livius Secundus</p>
@@ -1825,7 +1839,7 @@
 <h2>Glossary of Terms</h2>
 </header>
 <div class="glossary-intro">
-<p>Names, places, objects, allusions, and terms from <em>Serpent’s Egg</em>. The full glossary contains <strong>3,734 entries</strong> and includes the novel’s ending.</p>
+<p>Names, places, objects, allusions, and terms from <em>Serpent’s Egg</em>. The full glossary contains <strong>3,740 entries</strong> and includes the novel’s ending.</p>
 <p>Page references follow the 1987 Morrigan edition. Click a page reference to open the corresponding chapter of this guide.</p>
 <p><a href="#glossary-key-terms">Key terms by subject ↓</a></p>
 </div><section class="glossary-browser" aria-label="Complete alphabetical glossary">
@@ -1993,7 +2007,7 @@
 <div style="display: grid; gap: 16px; margin-top: 20px;">
 <div style="padding: 16px; background: rgba(201,162,39,0.06); border-left: 3px solid #a8822c;">
 <p style="font-family: 'Cinzel', serif; font-size: 1.06rem; color: #7a5a14; margin-bottom: 6px;">Inneall’s Ocean</p>
-<p style="color: #2a2018; font-size: 1.03rem; line-height: 1.6;">An ocean ultimately covering about ten thousand square miles of eastern Oklahoma, made by a computer-girl who declares, “I’ll make some crews and ships for sea. I’ll even make an ocean.” Oceanic Metastasis reveals four additional colors in its depths. Schimp reports that scientists judged the ocean “more benevolent than malevolent” and that its dependence on Inneall protects her temporarily. The epilog says it was planned at least thirty years before she was manufactured.</p>
+<p style="color: #2a2018; font-size: 1.03rem; line-height: 1.6;">An ocean ultimately covering about ten thousand square miles of eastern Oklahoma, made by a computer-girl who declares, “I’ll make some crews and ships for sea. I’ll even make an ocean.” Oceanic Metastasis reveals four additional colors in its depths. Inneall hears in imagination the sound of the waves going round the earth without once meeting land (130–31). Schimp tells her that Science can say “Thus far and no farther” to her ocean (161). Compare <a href="https://bible.usccb.org/bible/job/38" style="color: #245c60;">Job 38:8–11</a>. The epilog says it was planned at least thirty years before she was manufactured.</p>
 </div>
 <div style="padding: 16px; background: rgba(107,26,42,0.06); border-left: 3px solid #8a2a3a;">
 <p style="font-family: 'Cinzel', serif; font-size: 1.06rem; color: #772433; margin-bottom: 6px;">Oceanic Metastasis</p>
@@ -2095,7 +2109,7 @@
 <div style="display: grid; gap: 16px;">
 <div style="padding: 16px; background: rgba(201,162,39,0.06); border-left: 3px solid #a8822c;">
 <p style="font-family: 'Cinzel', serif; font-size: 1.06rem; color: #7a5a14; margin-bottom: 6px;">Three</p>
-<p style="color: #2a2018; font-size: 1.03rem; line-height: 1.6;">The Three. Three Days of Summerset. Three corners of the world. Three Fates. Three flames over Gajah. Three-track prowls. Three children in each experiment. Inneall’s triangle. Axel proposes Swinburne’s lines as a motto: “Where three men stand together / Are kingdoms less by three.” These recurrences suggest Trinitarian associations without making every triad identical in meaning.</p>
+<p style="color: #2a2018; font-size: 1.03rem; line-height: 1.6;">The Three. Three Days of Summerset. Three corners of the world. Three Fates. Three flames over Gajah. Three-track prowls. Three children in each experiment. Inneall’s triangle. Axel’s proposed motto ends with “Are kingdoms less by three” (2). See <a href="#swinburne" style="color: #245c60;">Swinburne’s refrain</a>. These recurrences suggest Trinitarian associations without making every triad identical in meaning.</p>
 </div>
 <div style="padding: 16px; background: rgba(107,26,42,0.06); border-left: 3px solid #8a2a3a;">
 <p style="font-family: 'Cinzel', serif; font-size: 1.06rem; color: #772433; margin-bottom: 6px;">Twelve (or Eleven)</p>
@@ -2117,7 +2131,7 @@
 <div style="display: grid; gap: 16px; margin-top: 16px;">
 <div style="padding: 16px; background: rgba(107,26,42,0.06); border-left: 3px solid #8a2a3a;">
 <p style="font-family: 'Cinzel', serif; font-size: 1.06rem; color: #772433; margin-bottom: 6px;">Henryetta’s Blood</p>
-<p style="color: #2a2018; font-size: 1.03rem; line-height: 1.6;">“You will shed your blood for your passionate beliefs and loyalties until you have no more blood to shed. And then you will grow more blood and shed it again. But you will recover every time until the last time.” Henryetta protests, “I am squeamish and frightened at the sight of blood,” but the prophecy is true. She demands the knife; the knife finds her throat.</p>
+<p style="color: #2a2018; font-size: 1.03rem; line-height: 1.6;">“You will shed your blood for your passionate beliefs and loyalties until you have no more blood to shed. And then you will grow more blood and shed it again. But you will recover every time until the last time.” Henryetta objects, “I am squeamish and frightened at the sight of blood, most especially my own” (62). As Quentillius Quern dies, she notices a drop of his blood on his eyelash. “It is like a red star there” (140). When Carcajou and Schimp lay Henryetta in her cenotaph, the knife Quern got for her is still in her belt. The knife in her throat is Alfred’s (149–50).</p>
 </div>
 <div style="padding: 16px; background: rgba(201,162,39,0.06); border-left: 3px solid #a8822c;">
 <p style="font-family: 'Cinzel', serif; font-size: 1.06rem; color: #7a5a14; margin-bottom: 6px;">Bloody Mary Muldoon</p>
@@ -2133,8 +2147,8 @@
 </div>
 </div>
 </main>
-<script src="glossary-data.js?v=20261107-2"></script>
-<script src="glossary.js?v=20261107-2"></script>
+<script src="glossary-data.js?v=20261221-1"></script>
+<script src="glossary.js?v=20261221-1"></script>
 <script>
 // Floating particles
 const particlesContainer = document.getElementById('particles');
@@ -2293,8 +2307,9 @@ if (!document.querySelector('.chapter.active')) showTarget('ch1');
 const audioBtn = document.getElementById('audioBtn');
 const ambientAudio = document.getElementById('ambientAudio');
 const audioSources = [...ambientAudio.querySelectorAll('source')];
-let audioUnavailable = false;
-function syncAudio(unavailable = false) {
+let audioUnavailable = Boolean(ambientAudio.error) || ambientAudio.networkState === HTMLMediaElement.NETWORK_NO_SOURCE;
+function syncAudio(unavailable = audioUnavailable) {
+    audioBtn.hidden = audioUnavailable;
     const playing = !ambientAudio.paused && !ambientAudio.ended && !unavailable;
     audioBtn.classList.toggle('playing', playing);
     audioBtn.setAttribute('aria-pressed', String(playing));
@@ -2303,6 +2318,10 @@ function syncAudio(unavailable = false) {
     audioBtn.setAttribute('aria-label', label);
 }
 syncAudio();
+ambientAudio.addEventListener('loadedmetadata', () => {
+    audioUnavailable = false;
+    syncAudio();
+});
 function startAudio() {
     return new Promise((resolve, reject) => {
         if (audioUnavailable || ambientAudio.error || ambientAudio.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) {
